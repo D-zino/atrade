@@ -1749,6 +1749,12 @@
       "at": "2026-11-15T23:23:27+00:00",
       "hypotheses": 15,
       "week_start": "2026-11-16"
+    },
+    {
+      "type": "week_ahead",
+      "at": "2026-12-20T23:53:09+00:00",
+      "hypotheses": 15,
+      "week_start": "2026-12-21"
     }
   ],
   "last_open": {

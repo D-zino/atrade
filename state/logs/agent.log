@@ -421,3 +421,4 @@
 [2026-12-20T23:53:09Z] [INFO] WEEK-AHEAD done: 15 hypotheses for week of 2026-12-21
 [2026-12-21T21:22:28Z] [WARN] PAUSED — skipping close run.
 [2026-12-22T19:45:11Z] [WARN] PAUSED — skipping open run (see state.json resume).
+[2026-12-23T19:24:01Z] [WARN] PAUSED — skipping open run (see state.json resume).

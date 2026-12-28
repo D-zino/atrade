@@ -425,3 +425,4 @@
 [2026-12-24T19:19:12Z] [WARN] PAUSED — skipping open run (see state.json resume).
 [2026-12-27T22:25:15Z] [WARN] Telegram not configured (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID missing) — skipping notification
 [2026-12-27T22:25:15Z] [INFO] WEEK-AHEAD done: 15 hypotheses for week of 2026-12-28
+[2026-12-28T23:06:55Z] [WARN] PAUSED — skipping close run.
